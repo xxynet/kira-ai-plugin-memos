@@ -1,0 +1,21 @@
+{
+  "url": {
+    "name": "Server URL",
+    "type": "string",
+    "default": "",
+    "hint": "URL of your memos server"
+  },
+  "token": {
+    "name": "Token",
+    "type": "string",
+    "default": "",
+    "hint": "Access token from your memos server"
+  },
+  "visibility": {
+    "name": "DefaultVisibility",
+    "type": "enum",
+    "options": ["PUBLIC", "PRIVATE"],
+    "default": "PUBLIC",
+    "hint": "Access token from your memos server"
+  }
+}
