@@ -1,8 +1,10 @@
 {
     "display_name": "memos",
     "plugin_id": "kira-ai-plugin-memos",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "author": "xxynet",
+    "icon": "icon.webp",
+    "tags": ["memo", "notes"],
     "description": "Post posts to memos server",
     "repo": "https://github.com/xxynet/kira-ai-plugin-memos"
 }
